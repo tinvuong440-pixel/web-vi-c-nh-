@@ -1,0 +1,9 @@
+[project]
+name = "house-schedule"
+version = "0.1.0"
+description = "Apple-style household chore registration and check-in web app"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+]

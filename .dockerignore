@@ -1,0 +1,13 @@
+.venv/
+data/
+tests/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.db-shm
+*.db-wal
+.git/
+.github/
+.pytest_cache/
+*.md

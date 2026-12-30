@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: nha-chung-web
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOUSE_DATA_DIR
+        value: /app/data
+      - key: PORT
+        value: "8080"

@@ -1,0 +1,17 @@
+{
+  "name": "Nhà Chung — Lịch Việc Nhà",
+  "short_name": "Việc Nhà",
+  "description": "Đăng ký lịch nấu ăn, dọn dẹp, đổ rác và theo dõi check-in đúng hạn.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#007AFF",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
